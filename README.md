@@ -1,4 +1,4 @@
-# Decode Bookstore 2026
+# Decode Code-Truck Bookstore 2026
 
 ## Java configuration with sdkman
 
