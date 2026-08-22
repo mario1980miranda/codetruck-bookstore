@@ -6,6 +6,19 @@
 sdk env init
 ```
 
+## Postgres configuration at Neon platform
+```text
+https://neon.com/
+```
+
+### Create your Neon API Key
+Guides :
+```text
+https://neon.com/docs/guides/java
+
+https://neon.com/docs/ai/connect-mcp-clients-to-neon#claude-code
+```
+
 ## Claude code installation
 
 ```bash
@@ -30,7 +43,7 @@ It is memory of the project
 
 ```markdown
 # CLAUDE.md
-Projet Spring Boot + Java 17.
+Projet Spring Boot + Java 25.
 - Build: ./mvnw clean install
 - Tests: ./mvnw test
 - Suivre les conventions du package com.decoder.bookstore

@@ -6,7 +6,7 @@ Doc: https://neon.com/guides/claude-code-mcp-neon
 
 ```
 
-Use o MCP do Neon no projeto id falling-sunset-47410845 chamado "codetruck-bookstore" e crie um database chamado "bookstore-db". Me mostre a connection string resultante.
+Use o MCP do Neon no projeto id morning-bread-58529434 chamado "codetruck-bookstore" e crie um database chamado "bookstore-db". Me mostre a connection string resultante.
 
 Depois, no arquivo application.yaml configure:
 - datasource apontando para o Neon, lendo as credenciais de variáveis de
