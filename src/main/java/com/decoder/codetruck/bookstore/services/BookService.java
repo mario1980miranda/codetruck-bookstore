@@ -14,9 +14,11 @@ import java.util.UUID;
 public class BookService {
 
     private final BookRepository bookRepository;
+    private final ReviewService reviewService;
 
-    public BookService(BookRepository bookRepository) {
+    public BookService(BookRepository bookRepository, ReviewService reviewService) {
         this.bookRepository = bookRepository;
+        this.reviewService = reviewService;
     }
 
     public List<BookModel> findAll() {
@@ -27,10 +29,13 @@ public class BookService {
         return bookRepository.findById(id);
     }
 
-    // Creates a new book: copies the DTO fields into a new entity and persists it.
+    // Creates a new book: copies the DTO fields into a new entity, asks the
+    // ReviewService for the AI-generated review of the title (which may be null,
+    // and null is allowed for this field) and persists the complete entity once.
     public BookModel save(BookRecordDto bookRecordDto) {
         var bookModel = new BookModel();
         BeanUtils.copyProperties(bookRecordDto, bookModel);
+        bookModel.setReview(reviewService.generateReview(bookModel.getTitle()));
         return bookRepository.save(bookModel);
     }
 
